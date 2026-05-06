@@ -1,0 +1,10 @@
+# TargetRFdiffusion 核心依赖（训练 + 推理采样）
+torch>=2.0.0
+pandas>=1.5.0
+numpy>=1.24.0
+biopython>=1.81
+tqdm>=4.65.0
+peptidebuilder>=1.1.0
+
+# 可选：推理时若使用 --openmm_min 对复合物做能量最小化，请额外安装
+# openmm>=8.0

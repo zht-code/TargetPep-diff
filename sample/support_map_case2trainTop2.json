@@ -1,0 +1,92 @@
+{
+  "1BE9": {
+    "nearest_train": [
+      "1BE9",
+      "1TP3"
+    ],
+    "support_pdbs": [
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_01.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_02.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_03.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_04.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_05.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_06.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_07.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_08.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_09.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/pep_10.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1BE9/cands/peptide.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_01.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_02.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_03.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_04.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_05.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_06.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_07.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_08.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_09.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/pep_10.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/1TP3/cands/peptide.pdb"
+    ]
+  },
+  "1CKA": {
+    "nearest_train": [
+      "5IH2",
+      "5L23"
+    ],
+    "support_pdbs": [
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_01.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_02.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_03.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_04.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_05.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_06.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_07.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_08.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_09.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/pep_10.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5IH2/cands/peptide.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_01.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_02.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_03.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_04.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_05.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_06.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_07.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_08.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_09.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/pep_10.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/5L23/cands/peptide.pdb"
+    ]
+  },
+  "4GQ6": {
+    "nearest_train": [
+      "4GQ6",
+      "6OPJ"
+    ],
+    "support_pdbs": [
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_01.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_02.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_03.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_04.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_05.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_06.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_07.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_08.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_09.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/pep_10.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/4GQ6/cands/peptide.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_01.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_02.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_03.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_04.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_05.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_06.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_07.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_08.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_09.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/pep_10.pdb",
+      "/root/autodl-tmp/TargetRFdiffusion/train_data/6OPJ/cands/peptide.pdb"
+    ]
+  }
+}
